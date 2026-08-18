@@ -1,0 +1,30 @@
+{
+  "name": "baseurl-probe",
+  "version": "0.1.0",
+  "description": "模型供应商 baseURL 智能探测：配置保存后自动探测裸路径与 /v1 路径，若 /v1 可用则自动补全，解决 mze 这类必须带 /v1 的服务端无法对话问题。",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/test-core.js",
+    "test:host": "node test/test-host.js"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    }
+  }
+}

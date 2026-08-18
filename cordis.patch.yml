@@ -1,0 +1,5 @@
+# baseurl-probe bundle patch — 作为 patch 层插入插件行。
+# 装入 profile 后 composeProfile 自动应用（无需手工改 cordis.patch.yml）。
+- insert:
+    - id: baseurl-probe
+      name: baseurl-probe
